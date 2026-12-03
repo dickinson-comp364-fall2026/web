@@ -1,5 +1,17 @@
 # Detailed schedule and resources
 
+## Class 26
+
+Announcement:
+* exam 2 questions and solutions are available on Brightspace.
+
+Today:
+* Final project workday.
+* Discuss FP1 with instructor.
+
+## Class 25
+
+Exam 2
 
 
 ## Class 24
