@@ -6,7 +6,8 @@ Announcement:
 * exam 2 questions and solutions are available on Brightspace.
 
 Today:
-* Final project workday.
+* Complete course evaluations: <https://dickinson.campuslabs.com/eval-home/direct/7548756>
+* Work on final project.
 * Discuss FP1 with instructor.
 
 ## Class 25
