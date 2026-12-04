@@ -2,16 +2,19 @@
 
 ## Overview
 
-If you got less than 87% on the exam you can retake it. You self-administer the retake at a time and place of your choosing. Then you grade the exam yourself. Repeat multiple times if you want a better result. Then take your graded answers to the instructor during office hours, where you might be quizzed orally. Assuming you score 100% on the retake (and most people do, since you can do it multiple times), your new score will be the average of your original score and 87%. All parts of the process must be completed within 14 days after the exams are first returned to students.
+For exam 1: If you got less than 87% on the exam you can retake it. You self-administer the retake at a time and place of your choosing. Then you grade the exam yourself. Repeat multiple times if you want a better result. Then take your graded answers to the instructor during office hours, where you might be quizzed orally. Assuming you score 100% on the retake (and most people do, since you can do it multiple times), your new score will be the average of your original score and 87%. All parts of the process must be completed within 14 days after the exams are first returned to students.
+
+For exam 2: Same as above but the retake threshold is 90% instead of 87%.
 
 ## Retake thresholds
 
-The _retake threshold_ for exam 1 is 87%. This is explained further below.
+The _retake threshold_ for exam 1 is 87% and for exam 2 is 90%. This is explained further below.
 Other exams may have a different threshold.
 
 ## Deadline
 
 You must complete all parts of the retake process, including oral confirmation, within 14 days of the original exam being returned to students.
+* Exam 2: returned to students 12/4/2026, so retakes must be complete by 12/18/2026.
 
 ## Which exams can be retaken?
 

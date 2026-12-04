@@ -2,8 +2,10 @@
 
 ## Class 26
 
-Announcement:
+Announcements:
 * exam 2 questions and solutions are available on Brightspace.
+* retake threshold is 90%
+* retakes must be complete by 12/18/2026
 
 Today:
 * Complete course evaluations: <https://dickinson.campuslabs.com/eval-home/direct/7548756>
