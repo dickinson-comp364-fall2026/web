@@ -40,10 +40,8 @@ Individual posters:
   * [report](https://github.com/BenBrandt1/COMP364_Artificial_Intelligence_Final_Project/raw/main/COMP364_Final_Writeup.docx)
 * Aaron, "How Input Rounding Affects Softmax Cross-Entropy Gradients": 
   * [repo](https://github.com/aaronshin43/comp364-final-project)
-  * [poster html](https://github.com/aaronshin43/comp364-final-project/raw/main/output/poster.html)
-  * [poster pdf](https://github.com/aaronshin43/comp364-final-project/raw/main/output/pdf/poster.pdf)
-  * [report markdown](https://github.com/aaronshin43/comp364-final-project/blob/main/output/report.md)
-  * [report pdf](https://github.com/aaronshin43/comp364-final-project/raw/main/output/pdf/report.pdf)
+  * [poster html](https://github.com/aaronshin43/comp364-final-project/raw/main/output/poster.html), [poster pdf](https://github.com/aaronshin43/comp364-final-project/raw/main/output/pdf/poster.pdf)
+  * [report markdown](https://github.com/aaronshin43/comp364-final-project/blob/main/output/report.md), [report pdf](https://github.com/aaronshin43/comp364-final-project/raw/main/output/pdf/report.pdf)
 * John and Rohan, "Self-Preservation and Obedience in Large Language Models: A Trolley Dilemma Study": 
   * [repo](https://github.com/JinLeeGG/AI_trolly)
   * [report](https://github.com/JinLeeGG/AI_trolly/raw/main/paper/report.pdf)
