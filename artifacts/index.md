@@ -53,7 +53,7 @@ Individual posters:
 * Zach and Radiath, "Landmark-Based Heuristic Search on Road Networks": 
   * [repo](https://github.com/zdeitch/Search_Comparison)
   * [report](https://github.com/zdeitch/Search_Comparison/raw/main/Landmark_Based_Heuristic_Search_on_Road_Networks.pdf)
-  * [poster](https://github.com/zdeitch/Search_Comparison/raw/main/Landmark_Based_Heuristic_Search_on_Road_Networks_poster.pdf)
+  * [poster](./final-project/deitch-patwary-poster.pdf)
 * Jules and Joe, "Using Predictive AI To Approximate Coordinates": 
   * [repo](https://github.com/jborus27/CS364-final)
   * [slides](https://github.com/jborus27/CS364-final/raw/ef1012d35b570a14005cac9a235a8652dd53374a/Awareness.pdf)
