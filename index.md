@@ -16,5 +16,5 @@
 * [AI prompt](comp364-prompt.md)
 * [Instructor's office hours](https://johnmaccormick.github.io/jmac-web/office-hours.html)
 * [GitHub org](https://github.com/dickinson-comp364-fall2026)
-* [Artifiact gallery](artifacts/)
+* [Artifact gallery](artifacts/)
 * [Anthem: Learning AI](anthem/)
