@@ -59,9 +59,9 @@ Individual posters:
   * [slides](https://github.com/jborus27/CS364-final/raw/ef1012d35b570a14005cac9a235a8652dd53374a/Awareness.pdf)
   * [report](https://github.com/jborus27/CS364-final/raw/ef1012d35b570a14005cac9a235a8652dd53374a/Comp%20364%20Project%20Report.pdf)
 * Lam, "What Does One AI Answer Cost?: Energy and Accuracy of LLM Inference on a Laptop GPU": 
-  * [repo](https://github.com/tlamDson/Final_Project_Lam_Pham)
-  * [slides](https://github.com/tlamDson/Final_Project_Lam_Pham/raw/main/slides/presentation.pptx)
-  * [report](https://github.com/tlamDson/Final_Project_Lam_Pham/raw/main/report/report.pdf)
+  * [repo](https://github.com/tlamDson/Final_Project_Lam_Pham) (may be private)
+  * [slides](./final-project/pham.pptx)
+  * [report](./final-project/pham-report.pdf)
 * Lilly, "Comparison Between Search Algorithms on Real World Road Data":  
   * [repo](https://github.com/robertli149/COMP364-finalProject1)
   * [report](https://github.com/robertli149/COMP364-finalProject1/raw/main/Comparison%20Between%20Search%20Algorithms%20on%20Real%20World%20Road%20Data.pdf)
